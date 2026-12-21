@@ -34,7 +34,7 @@ function makeCalculator() {
       return this;
     },
     operate(operation, number) {
-      operation.call(tgit his, number);
+      operation.call(this, number);
 
       return this;
     },
