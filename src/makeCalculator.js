@@ -4,7 +4,7 @@
  * @return {object}
  */
 function makeCalculator() {
-  return {
+  const calculator = {
     result: 0,
     operate(callback, value) {
       this.result = callback(this.result, value);
@@ -29,6 +29,8 @@ function makeCalculator() {
       return this;
     },
   };
+
+  return calculator;
 }
 
 module.exports = makeCalculator;
