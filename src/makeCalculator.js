@@ -6,7 +6,7 @@
 function makeCalculator() {
   const result = 0;
 
-  const output = {
+  const calculator = {
     result,
     add(number) {
       this.result += number;
@@ -40,7 +40,7 @@ function makeCalculator() {
     },
   };
 
-  return output;
+  return calculator;
 }
 
 module.exports = makeCalculator;
