@@ -4,25 +4,47 @@
  * @returns {Object}
  */
 function makeCalculator() {
-  let value = 0;
+  const calculator = {
+    result: 0,
 
-  return {
     add(number) {
-      value += number;
+      this.result += number;
+
+      return this;
     },
 
     subtract(number) {
-      value -= number;
+      this.result -= number;
+
+      return this;
     },
 
-    getResult() {
-      return value;
+    multiply(number) {
+      this.result *= number;
+
+      return this;
     },
 
-    clear() {
-      value = 0;
+    divide(number) {
+      this.result /= number;
+
+      return this;
+    },
+
+    reset() {
+      this.result = 0;
+
+      return this;
+    },
+
+    operate(callback) {
+      this.result = callback(this.result);
+
+      return this;
     },
   };
+
+  return calculator;
 }
 
 module.exports = makeCalculator;
