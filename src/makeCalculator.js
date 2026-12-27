@@ -37,8 +37,8 @@ function makeCalculator() {
       return this;
     },
 
-    operate(callback) {
-      this.result = callback(this.result);
+    operate(callback, number) {
+      callback.call(this, number);
 
       return this;
     },
