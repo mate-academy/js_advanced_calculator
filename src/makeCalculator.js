@@ -1,10 +1,28 @@
 'use strict';
 
 /**
- * @return {object}
+ * @returns {Object}
  */
 function makeCalculator() {
-  // write code here
+  let value = 0;
+
+  return {
+    add(number) {
+      value += number;
+    },
+
+    subtract(number) {
+      value -= number;
+    },
+
+    getResult() {
+      return value;
+    },
+
+    clear() {
+      value = 0;
+    },
+  };
 }
 
 module.exports = makeCalculator;
